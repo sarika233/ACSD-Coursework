@@ -262,3 +262,84 @@ a {
     font-size: 24px;
   }
 }
+
+
+
+/* Movie search and filtering toolbar */
+
+.movie-toolbar {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.search-field {
+  flex: 1;
+  min-width: 0;
+}
+
+.filter-field {
+  width: 220px;
+}
+
+.search-field label,
+.filter-field label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #b8b8c7;
+}
+
+.search-field input,
+.filter-field select {
+  width: 100%;
+  min-height: 46px;
+  padding: 0 14px;
+  border: 1px solid #343442;
+  border-radius: 9px;
+  background: #191923;
+  color: #ffffff;
+  font: inherit;
+  outline: none;
+}
+
+.search-field input:focus,
+.filter-field select:focus {
+  border-color: #a78bfa;
+  box-shadow: 0 0 0 3px rgba(167, 139, 250, 0.15);
+}
+
+.search-field input::placeholder {
+  color: #858596;
+}
+
+.search-field input:focus-visible,
+.filter-field select:focus-visible,
+.error-message button:focus-visible {
+  outline: 2px solid #a78bfa;
+  outline-offset: 3px;
+}
+
+.error-message button {
+  margin-top: 8px;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 8px;
+  background: #a78bfa;
+  color: #171322;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .movie-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filter-field {
+    width: 100%;
+  }
+}
