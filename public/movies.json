@@ -1,0 +1,103 @@
+
+[
+  {
+    "id": 1,
+    "title": "Inception",
+    "year": 2010,
+    "genre": "Sci-Fi",
+    "rating": 8.8,
+    "duration": 148,
+    "overview": "A skilled thief enters people's dreams to steal secrets.",
+    "status": "Want to Watch"
+  },
+  {
+    "id": 2,
+    "title": "The Dark Knight",
+    "year": 2008,
+    "genre": "Action",
+    "rating": 9.0,
+    "duration": 152,
+    "overview": "Batman faces a dangerous criminal known as the Joker.",
+    "status": "Watched"
+  },
+  {
+    "id": 3,
+    "title": "Interstellar",
+    "year": 2014,
+    "genre": "Sci-Fi",
+    "rating": 8.7,
+    "duration": 169,
+    "overview": "Explorers travel through space to find a new home for humanity.",
+    "status": "Watching"
+  },
+  {
+    "id": 4,
+    "title": "The Shawshank Redemption",
+    "year": 1994,
+    "genre": "Drama",
+    "rating": 9.3,
+    "duration": 142,
+    "overview": "Two prisoners develop a friendship over many years.",
+    "status": "Watched"
+  },
+  {
+    "id": 5,
+    "title": "Parasite",
+    "year": 2019,
+    "genre": "Thriller",
+    "rating": 8.5,
+    "duration": 132,
+    "overview": "A poor family becomes involved with a wealthy household.",
+    "status": "Want to Watch"
+  },
+  {
+    "id": 6,
+    "title": "The Matrix",
+    "year": 1999,
+    "genre": "Sci-Fi",
+    "rating": 8.7,
+    "duration": 136,
+    "overview": "A hacker discovers that reality is not what it seems.",
+    "status": "Watched"
+  },
+  {
+    "id": 7,
+    "title": "Pulp Fiction",
+    "year": 1994,
+    "genre": "Crime",
+    "rating": 8.9,
+    "duration": 154,
+    "overview": "Interconnected stories unfold in the criminal underworld.",
+    "status": "Want to Watch"
+  },
+  {
+    "id": 8,
+    "title": "Spider-Man: Into the Spider-Verse",
+    "year": 2018,
+    "genre": "Animation",
+    "rating": 8.4,
+    "duration": 117,
+    "overview": "Miles Morales discovers his powers and meets other Spider-heroes.",
+    "status": "Watching"
+  },
+  {
+    "id": 9,
+    "title": "Gladiator",
+    "year": 2000,
+    "genre": "Action",
+    "rating": 8.5,
+    "duration": 155,
+    "overview": "A betrayed Roman general seeks justice.",
+    "status": "Want to Watch"
+  },
+  {
+    "id": 10,
+    "title": "Coco",
+    "year": 2017,
+    "genre": "Animation",
+    "rating": 8.4,
+    "duration": 105,
+    "overview": "A young musician discovers his family's history in the Land of the Dead.",
+    "status": "Watched"
+  }
+]
