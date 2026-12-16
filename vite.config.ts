@@ -4,7 +4,6 @@ import { defineConfig } from 'vite'
 
 export default defineConfig({
   base: 'ACSD-Coursework',
-  plugins: [react()],
-  base: '/ACSD-Coursework/',
+  plugins: [react()]
 })
 
